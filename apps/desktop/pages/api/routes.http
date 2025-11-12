@@ -1,0 +1,9 @@
+POST http://localhost:3001/api/contact/
+Content-Type: application/json
+
+{
+    "name": "Jainil Rana",
+    "email": "contact@joeyderuiter.me",
+    "company": "Joey Inc.",
+    "message": "foobar123"
+}
